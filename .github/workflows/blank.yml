@@ -10,8 +10,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Listar archivos subidos
-        run: find . -type f -not -path './.git/*' | sort
+      - name: Diagnostico
+        run: |
+          echo "=== ARCHIVOS ==="
+          find . -type f -not -path './.git/*' | sort
+          echo "=== settings ==="
+          cat settings.gradle.kts
+          echo "=== app/build.gradle.kts ==="
+          head -n 8 app/build.gradle.kts
 
       - uses: actions/setup-java@v4
         with:
