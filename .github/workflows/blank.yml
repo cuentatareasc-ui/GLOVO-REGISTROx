@@ -7,17 +7,16 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: "glovo-copiloto (5)/glovo-copiloto"
     steps:
       - uses: actions/checkout@v4
 
-      - name: Diagnostico
+      - name: Comprobar versiones
         run: |
-          echo "=== ARCHIVOS ==="
-          find . -type f -not -path './.git/*' | sort
-          echo "=== settings ==="
-          cat settings.gradle.kts
-          echo "=== app/build.gradle.kts ==="
-          head -n 8 app/build.gradle.kts
+          echo "=== busca ksp/room (no debe salir nada) ==="
+          grep -rn "ksp\|androidx.room" --include=*.kts --include=*.kt . || echo "limpio"
 
       - uses: actions/setup-java@v4
         with:
@@ -34,4 +33,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: glovo-copiloto-debug
-          path: "app/build/outputs/apk/debug/*.apk"
+          path: "glovo-copiloto (5)/glovo-copiloto/app/build/outputs/apk/debug/*.apk"
