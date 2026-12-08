@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Glovo Copiloto</string>
+    <string name="acc_desc">Pulsa el botón del mapa en la app de reparto cuando empiezas la ruta hacia el cliente. No lee ni envía datos personales.</string>
+</resources>
