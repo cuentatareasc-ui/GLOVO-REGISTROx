@@ -28,7 +28,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: glovo-copiloto-debug
-          path: app/build/outputs/apk/debug/*.apk
-        run: |
-          echo Add other actions to build,
-          echo test, and deploy your project.
+          path: "app/build/outputs/apk/debug/*.apk"
