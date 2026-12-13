@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Glovo Tracker Pro</string>
+    <string name="accessibility_label">Glovo Tracker Pro - lector de pantalla de Glovo</string>
+    <string name="accessibility_description">Lee los textos visibles de la aplicación de Glovo para detectar las fases del pedido (recogida, entrega). No lee contraseñas ni campos editables y no modifica ni controla Glovo.</string>
+</resources>
